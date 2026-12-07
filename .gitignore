@@ -1,0 +1,15 @@
+# secrets and local data
+.env
+backend/.env
+*.sqlite3
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+staticfiles/
+
+# Node
+node_modules/
+build/
